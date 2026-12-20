@@ -14,8 +14,7 @@ Raw Dataset
 Python Data Cleaning
       ↓
 SQL Analysis
-      ↓
-Power BI Dashboard
+
 
 
 ## Dataset
