@@ -7,11 +7,6 @@ This repository contains an end-to-end data analytics project using the Olist Br
 
 The objective of this project is to transform raw transactional data into meaningful business insights through data cleaning, SQL analysis, and interactive Power BI dashboards.
 
-## Project Status
-
-🚧 Work in Progress
-
-
 ## Project Workflow
 
 Raw Dataset
