@@ -1,5 +1,5 @@
 
-# Olist E-commerce Data Analysis (End-to-End Project)
+# Olist E-commerce Data Analysis (Data Cleaning & SQL Analysis)
 
 ## Overview
 
